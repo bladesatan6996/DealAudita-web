@@ -1,0 +1,6 @@
+reportes_web/
+.estado
+*.txt
+*.bin
+*.bpp
+
